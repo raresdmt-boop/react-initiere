@@ -21,7 +21,7 @@ export default function Ex9dFactorial() {
     onChange = {(e) => setN(Number(e.target.value))}>
     </input>
 
-    <p>!{n} = {factorial(n)}</p>
+    <p>{n}! = {factorial(n)}</p>
   </>
   );
 }

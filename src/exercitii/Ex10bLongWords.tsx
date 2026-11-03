@@ -16,7 +16,7 @@ export default function Ex10bLongWords() {
     <>
       <p>Toate cuvintele: {words.join(", ")}</p>
       <p>Cuvinte lungi: {longWords.join(", ")}</p>
-      <p>Număr cuvinte lungi: {longWords.length}</p>
+      <p>Câte cuvinte lungi: {longWords.length}</p>
     </>
   );
 }
